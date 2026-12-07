@@ -52,7 +52,7 @@ Explore my repositories for source code, implementation details, and project upd
   <img src="https://streak-stats.demolab.com?user=SUDIP-SAU&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" /></div>🐍 Contribution Activity
 <div align="center">
   <img src="https://raw.githubusercontent.com/SUDIP-SAU/SUDIP-SAU/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
-</div>To enable the contribution snake, add a GitHub Actions workflow that generates the output branch asset. Until then, this image may not appear.
+</div>
 
 🤝 Connect With Me
 <p align="left">
