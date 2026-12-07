@@ -46,13 +46,24 @@ Explore my repositories for source code, implementation details, and project upd
 - ☁️ Google Cloud skill badges in Data Management and Speech API in ML & AI.
 - 💻 Completed a Full-Stack Development Internship at Decodelabs.
 - 🎓 Completed courses in C/C++, Java, and ChatGPT fundamentals.
-📊 GitHub Analytics
-<div align="center">  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SUDIP-SAU&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" alt="Sudip's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SUDIP-SAU&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
-  <img src="https://streak-stats.demolab.com?user=SUDIP-SAU&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" /></div>🐍 Contribution Activity
+
+<h2 align="center">📊 GitHub Analytics</h2>
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SUDIP-SAU/SUDIP-SAU/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake animation" />
+  <img src="./profile/stats.svg" height="180" alt="Sudip's GitHub Stats" />
+  <img src="./profile/top-langs.svg" height="180" alt="Most Used Languages" />
 </div>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SUDIP-SAU&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
+
+<h2 align="center">🐍 Contribution Activity</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/SUDIP-SAU/SUDIP-SAU/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake Animation" />
+</p>
+
 
 🤝 Connect With Me
 <p align="left">
