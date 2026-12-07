@@ -63,19 +63,23 @@
 
 ---
 
+
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| **Guardian AI** | An agent-side shield designed to detect dark patterns in shopping-agent workflows. |
-| **AutoEvaluator** | An AI-assisted answer-sheet evaluation system using OCR and automated assessment. |
-| **Smart Mess Analysis System** | A smart mess-management project focused on analysing and improving mess operations; selected for a college patent. |
-| **Smart Student Result Ranking System** | A MERN-stack project for analysing student results and generating rankings. |
-| **GatherWell** | An event-management system for organizing events and related workflows. |
-| **3D ULPIN & Vertical Property Mapping** | A project focused on 3D ULPIN generation and vertical property mapping. |
+<div align="center">
+
+### 🛡️ [Guardian AI](https://github.com/SUDIP-SAU/Guardian_AI)
+
+### ☕ [Solstice Roastery – Small Batch Coffee](https://github.com/SUDIP-SAU/Solstice-Roastery---Small-Batch-Coffee--Slow-Roasted)
+
+### ₿ [Cryptocurrency Website](https://github.com/SUDIP-SAU/Cryptocurrency-Website)
+
+### ✅ [Task Manager DB](https://github.com/SUDIP-SAU/Task-Manager-db)
+
+</div>
 
 <p align="center">
-  <b>🚀 Explore my repositories for source code, implementation details, and project updates!</b>
+  <b>🚀 Explore my repositories to see what I'm building!</b>
 </p>
 
 ---
